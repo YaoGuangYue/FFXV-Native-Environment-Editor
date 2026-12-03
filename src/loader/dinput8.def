@@ -1,0 +1,7 @@
+LIBRARY dinput8
+EXPORTS
+    DirectInput8Create=FFXV_DirectInput8Create
+    DllCanUnloadNow=FFXV_DllCanUnloadNow PRIVATE
+    DllGetClassObject=FFXV_DllGetClassObject PRIVATE
+    DllRegisterServer=FFXV_DllRegisterServer PRIVATE
+    DllUnregisterServer=FFXV_DllUnregisterServer PRIVATE

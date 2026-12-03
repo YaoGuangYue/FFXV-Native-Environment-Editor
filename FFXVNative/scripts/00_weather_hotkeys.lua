@@ -1,0 +1,14 @@
+-- FFXV Native Environment Editor - Lua user script template
+-- Core bindings are already provided by the native hotkey manager:
+--   [  = CLOUD_ALTITUDE -1000
+--   ]  = CLOUD_ALTITUDE +1000
+--   ;  = TIME -1 hour
+--   '  = TIME +1 hour
+--
+-- This file intentionally registers no additional default hotkeys, so loading
+-- Lua cannot change weather unless the user explicitly adds a script action.
+
+-- Example (uncomment to enable):
+-- ffxv.hotkey.bind("Alt+PageUp", function()
+--     ffxv.weather.add("CLOUD_COVERAGE", 0.05, 0.0)
+-- end, "Cloud coverage +0.05")
