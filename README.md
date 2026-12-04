@@ -137,4 +137,6 @@ Non-commercial. See
 [`NON_COMMERCIAL_NOTICE.md`](NON_COMMERCIAL_NOTICE.md) and
 [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
+
 **Author:** YaoGuangyue@X · [X / Twitter](https://x.com/Yaoguangyue)
+This project was developed with assistance from OpenAI ChatGPT.
